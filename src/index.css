@@ -1,0 +1,24 @@
+/* 彻底重置浏览器默认外边距 */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+}
+
+/* 剥夺原模板给 #root 加上的所有居中和宽度限制，强制全宽、靠左 */
+#root {
+  width: 100vw !important;
+  max-width: 100vw !important;
+  min-width: 100vw !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+  display: block !important;
+}
+
+/* 移除 H1、H2 默认的现代英文字体，统一换成纯硬核的等宽字体 */
+h1, h2, p, a, div {
+  font-family: monospace !important;
+}
