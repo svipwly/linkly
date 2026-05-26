@@ -1,9 +1,6 @@
 import { useState, useEffect } from 'react';
 import Markdown from 'react-markdown';
 
-// ==========================================
-// 🛠️ 在这里全局修改你的字体大小
-// ==========================================
 const CONFIG = {
   categorySize: '16px',    // 分类目录的大小
   linkSize: '14px',        // 网址链接的大小
